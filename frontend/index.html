@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🏥 Twin Health Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="chat-container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="header-left">
+            <span class="logo-emoji">🏥</span>
+            <div class="header-text">
+                <h2>Twin Health</h2>
+                <span class="subtitle">🤖 Healthcare AI Assistant</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHAT AREA -->
+    <div id="chat-box"></div>
+
+    <!-- INPUT -->
+    <div class="input-area">
+        <input 
+            type="text" 
+            id="user-input" 
+            placeholder="💬 Ask about duration ⏳, cost 💳, or Twin Health…" 
+            
+        />
+        <button onclick="sendMessage()">Send ➤</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
